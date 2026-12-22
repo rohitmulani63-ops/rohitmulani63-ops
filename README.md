@@ -18,6 +18,7 @@ The [contribution log](https://github.com/rohitmulani63-ops/accepted-open-source
 <!-- rtl-work:start -->
 
 - [<img src="https://github.com/slint-ui.png?size=40" width="20" height="20" alt=""> **Slint**](https://github.com/slint-ui/slint/pull/14595) · long RTL lines end in "…" instead of spilling out of their box · merged
+- [<img src="https://github.com/wagtail.png?size=40" width="20" height="20" alt=""> **Wagtail guide**](https://github.com/wagtail/guide/pull/529) · the language menu no longer links to `None` when a translation has no URL, as it did for Arabic on 45 pages (finished together with the maintainer) · merged
 - [<img src="https://github.com/dequelabs.png?size=40" width="20" height="20" alt=""> **axe-core**](https://github.com/dequelabs/axe-core/pull/5508) · color-contrast stops mistaking Arabic text for icons · open
 - [<img src="https://github.com/grommet.png?size=40" width="20" height="20" alt=""> **Grommet**](https://github.com/grommet/grommet/pull/8219) · TextInput's clear, copy and password buttons follow `dir="rtl"` · open
 - [<img src="https://github.com/django-commons.png?size=40" width="20" height="20" alt=""> **Django Debug Toolbar**](https://github.com/django-commons/django-debug-toolbar/pull/2519) · first step to RTL: logical CSS and a lint check · open
