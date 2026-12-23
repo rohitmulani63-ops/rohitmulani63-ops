@@ -1,17 +1,20 @@
-Hi, I'm Rohit. I work on open-source projects, with a lot of help from AI coding tools. Lately it's mostly pyenv and Appium, plus right-to-left bugs in UI code.
+# Hi, I'm Rohit.
 
-### Merged
+I work on the open-source tools developers rely on, from installing Python to testing an app before release.
 
-- [<img src="https://github.com/pyenv.png?size=40" width="20" height="20" alt=""> **pyenv**](https://github.com/pyenv/pyenv/pull/3642) · `pyenv install` can build RustPython, from its main branch or [a release](https://github.com/pyenv/pyenv/pull/3654)
-- [<img src="https://github.com/pyenv.png?size=40" width="20" height="20" alt=""> **pyenv**](https://github.com/pyenv/pyenv/pull/3620) · an option to stop the build when your own download mirror fails, instead of falling back to the original site (finished together with the maintainer)
-- [<img src="https://github.com/appium.png?size=40" width="20" height="20" alt=""> **Appium .NET client**](https://github.com/appium/dotnet-client/pull/1191) · adding capabilities for a local server no longer changes the options object you pass in
-- [<img src="https://github.com/webpro-nl.png?size=40" width="20" height="20" alt=""> **Knip**](https://github.com/webpro-nl/knip/pull/2403) · plugins for electron-builder and [Trigger.dev](https://github.com/webpro-nl/knip/pull/2438), so the build hooks and job files they run aren't reported as unused
-- [<img src="https://github.com/slint-ui.png?size=40" width="20" height="20" alt=""> **Slint**](https://github.com/slint-ui/slint/pull/14874) · components based on `PopupWindow`, like the date picker, compile inside `if` and `for`
-- [<img src="https://github.com/tursodatabase.png?size=40" width="20" height="20" alt=""> **Turso**](https://github.com/tursodatabase/turso/pull/11313) · saving files and images through SQLAlchemy works in the Python bindings
-- [<img src="https://github.com/mozilla.png?size=40" width="20" height="20" alt=""> **Mozilla Pontoon**](https://github.com/mozilla/pontoon/pull/4643) · a new custom username can't take over another contributor's profile page
-- [<img src="https://github.com/microsoft.png?size=40" width="20" height="20" alt=""> **Fluent UI Blazor**](https://github.com/microsoft/fluentui-blazor/pull/5582) · screen readers announce calendar years as buttons
+## Where I contribute
 
-The [contribution log](https://github.com/rohitmulani63-ops/accepted-open-source-contributions) says what most of my merged pull requests changed, and GitHub has [the full list](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Arohitmulani63-ops&type=pullrequests). I joined GitHub in June 2026, and many of the early ones are in small projects.
+**Test automation** · I work across [Appium](https://github.com/appium/appium/pulls?q=is%3Apr+is%3Amerged+author%3Arohitmulani63-ops), [Appium Inspector](https://github.com/appium/appium-inspector/pulls?q=is%3Apr+is%3Amerged+author%3Arohitmulani63-ops) and the [.NET client](https://github.com/appium/dotnet-client/pulls?q=is%3Apr+is%3Amerged+author%3Arohitmulani63-ops), from starting the server to turning recorded actions into code.
+
+**Python tooling** · I helped bring RustPython to [pyenv](https://github.com/pyenv/pyenv/pulls?q=is%3Apr+is%3Amerged+author%3Arohitmulani63-ops), from installing the development version to making new releases easier to add.
+
+**Accessibility and languages** · I've worked on screen reader support in [Microsoft Fluent UI Blazor](https://github.com/microsoft/fluentui-blazor/pull/5582), right-to-left text in [Slint](https://github.com/slint-ui/slint/pull/14595) and translator profiles in [Mozilla Pontoon](https://github.com/mozilla/pontoon/pull/4643).
+
+## What I'm building
+
+I built [Missing Is Not Zero](https://github.com/rohitmulani63-ops/missing-is-not-zero) to see whether AI reviewers can tell a missing test result from a passing one.
+
+[74 merged pull requests across 33 repositories](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Arohitmulani63-ops+-user%3Arohitmulani63-ops&type=pullrequests) · [Contribution log](https://github.com/rohitmulani63-ops/accepted-open-source-contributions)
 
 ### Right-to-left text
 
@@ -25,10 +28,4 @@ The [contribution log](https://github.com/rohitmulani63-ops/accepted-open-source
 
 <!-- rtl-work:end -->
 
-### Earlier
-
-Before that, I got 19 new templates and 4 fixes merged into [Dokploy's templates](https://github.com/Dokploy/templates/pulls?q=is%3Apr+is%3Amerged+author%3Arohitmulani63-ops).
-
-Earlier, through Drips Wave and GrantFox, I got docs and backend work merged in [QuickLendX](https://github.com/QuickLendX/quicklendx-protocol/pull/1373), [Credence](https://github.com/CredenceOrg/Credence-Frontend/pull/196), [Ignition Pay](https://github.com/Ignition-World/ignition-pay/pull/88) and [GuildPass](https://github.com/Adamantine-guild/guildpass-app/pull/56).
-
-If your project has a right-to-left bug, tag me on the issue.
+[Try Missing Is Not Zero](https://rohitmulani63-ops.github.io/#retry) · [Sponsor my work](https://github.com/sponsors/rohitmulani63-ops)
