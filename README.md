@@ -14,7 +14,7 @@ I work on the open-source tools developers rely on, from installing Python to te
 
 I built [Missing Is Not Zero](https://github.com/rohitmulani63-ops/missing-is-not-zero) to see whether AI reviewers can tell a missing test result from a passing one.
 
-[77 merged pull requests across 33 repositories](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Arohitmulani63-ops+-user%3Arohitmulani63-ops&type=pullrequests) · [Contribution log](https://github.com/rohitmulani63-ops/accepted-open-source-contributions)
+[78 merged pull requests across 33 repositories](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Arohitmulani63-ops+-user%3Arohitmulani63-ops&type=pullrequests) · [Contribution log](https://github.com/rohitmulani63-ops/accepted-open-source-contributions)
 
 ### Right-to-left text
 
